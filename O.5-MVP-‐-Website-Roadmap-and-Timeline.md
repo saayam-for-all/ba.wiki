@@ -1,6 +1,6 @@
 ## Proposed Release Date: May 31, 2025.
 
-## Project: [0.5 MVP] (https://github.com/orgs/saayam-for-all/projects/22/views/1)
+## Project: [0.5 MVP](https://github.com/orgs/saayam-for-all/projects/22/views/1)
 
 # Overview
 
