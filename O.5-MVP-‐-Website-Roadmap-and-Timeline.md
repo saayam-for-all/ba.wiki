@@ -1,4 +1,4 @@
-## Proposed Release Date: May 31, 2025. **🚨 Delayed to June 31st 🚨**
+# Proposed Release Date: May 31, 2025. ##**🚨 Delayed to June 31st 🚨**
 
 ## Project: [0.5 MVP](https://github.com/orgs/saayam-for-all/projects/22/views/1)
 
