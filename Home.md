@@ -16,12 +16,12 @@ gathering, documentation, communication, and project execution.
 This SOP applies to all part-time Business Analyst volunteers, interns, and team leads
 involved in business analysis activities. It is intended to be used as a reference for
 completing recurring BA tasks and ensuring collaboration across departments.
+
 **3. Roles and Responsibilities**
 
-Role Responsibilities
 BA Lead Oversees BA team, facilitates onboarding, assigns tasks,
-ensures quality control, and manages stakeholder alignment.
-BA Volunteer Gathers requirements, documents business processes, supports
+ensures quality control, and manages stakeholder alignment
+.BA Volunteer Gathers requirements, documents business processes, supports
 user stories, and collaborates with cross-functional teams.
 BA Intern Assists in process documentation, research, data gathering, and
 administrative support under BA guidance.
