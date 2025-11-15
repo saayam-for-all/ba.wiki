@@ -7,7 +7,7 @@ Since this page is publicly accessible, please ensure that no sensitive informat
 ---
 
 <details>
-<summary>Meeting - 10/16/2025</summary>
+<summary>Meeting - Nov 14, 2025 </summary>
 
 ### Date & Time:  
 •  2PM PST  
