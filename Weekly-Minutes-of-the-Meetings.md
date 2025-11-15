@@ -22,14 +22,31 @@ Since this page is publicly accessible, please ensure that no sensitive informat
 Rao Bhethanabotla,  
 Sudhisha Palle (Lead Business Analyst),  
 Akshil Kumar (Project Manager Representative) 
-Other Business analysts 
+and other Business analysts 
 
-### Topics Discussed:  
-•    
+### Overall:  
 
-### Progress:  
-•  
+Rao started the meeting by taking updates on all current projects and emphasized the need to finalize all pending items within the agreed timelines.
 
-### Key Points & Action Items:  
-•  
+### Discussion Point:   
+
+#### Project Status & Finalization
+
+* Rao requested each team to review their open tasks and move items towards closure.
+* Teams were asked to identify any blockers and escalate them early to avoid delays in delivery.
+
+#### Business Analyst & Product Manager Coordination
+
+The Business Analyst (BA) has been asked to connect with the Product Manager (PM) regarding the request categories needed.
+
+#### UX & UI Progress
+
+* UX Designers’ work is almost complete for the current scope.
+* The focus will now shift to: Working closely with the UI Engineer to ensure seamless handoff and implementation of UX designs.
+
+#### Collaborating with the Product Manager to:
+
+* Finalize user flows and edge cases.
+* Confirm and finalize the ETA for delivery.
+
 </details>
