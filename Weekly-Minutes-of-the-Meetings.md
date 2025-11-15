@@ -21,7 +21,7 @@ Since this page is publicly accessible, please ensure that no sensitive informat
 Rao Bhethanabotla,  
 Sudhisha Palle (Lead Business Analyst),  
 Akshil Kumar (Project Manager Representative) 
-and other business analysts 
+And other business analysts 
 
 ### Topics Discussed:  
 •    
