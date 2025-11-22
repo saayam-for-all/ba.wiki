@@ -65,7 +65,6 @@ PM and BA teams aligned on how to use GitHub for **Saayam for All – 1.0 MVP**,
   – Ensure **Lead BA (Sudhisha)** is included wherever the master table indicates.  
   – Keep the total number of assignees per issue/module within the agreed limit (up to **10 assignees**).  
 
----  
 
 ---
 
