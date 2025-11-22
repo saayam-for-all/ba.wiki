@@ -142,8 +142,8 @@ PM and BA teams aligned on how to use GitHub for **Saayam for All – 1.0 MVP**,
 
 ### Action Items  
 
-•  Split feature groups between Akshil and Nikhil and assign themselves to corresponding issues in [`saayam-for-all/biz`](https://github.com/saayam-for-all/biz).  
-•  Add **Lead BA (Sudhisha)** as assignee on all feature group issues.  
+•  Split feature groups between Akshil and Nikhil and assign themselves to corresponding issues assignees section in [`saayam-for-all/biz/issues`](https://github.com/saayam-for-all/biz/issues).  
+•  Add **Lead BA (Sudhisha)** as assignee on all feature group issues assignees section.  
 •  Ensure every MVP issue has at least one label, is attached to the `1.0 MVP` milestone, and is part of the  
    [1.0 MVP Release project board](https://github.com/orgs/saayam-for-all/projects/7/views/12?filterQuery=repo%3Asaayam-for-all%2Fbiz).  
 •  Add **Biz GitHub Issue ID** and **Issue Link** columns to the  
