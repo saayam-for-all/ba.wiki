@@ -7,19 +7,16 @@ Since this page is publicly accessible, please ensure that no sensitive informat
 
 ---
 <details>
-<summary>Meeting - GitHub BA / PM – Nov XX, 2025</summary>
+<summary>Meeting - Nov 22, 2025</summary>
 
-### Date & Time:  
-•  [Add time & timezone]  
-
-### Meeting Lead:  
-•  Akshil Kumar (Project Manager – BA Team)  
+### Time:  
+•  [2PM PST/ 5PM EST]  
 
 ### Attendees:  
 •  Rao K Bhethanabotla  
 •  Sudhisha Palle (Lead Business Analyst)  
-•  Nikhil Shiva-Narain-Rajavarthanan (Project Manager)  
 •  Akshil Kumar (Project Manager)  
+•  Nikhil Shiva-Narain-Rajavarthanan (Project Manager)  
 •  Sahil Rao Rane  
 •  Shreeda  
 •  Ahmed Unissa  
@@ -126,7 +123,7 @@ PM and BA teams aligned on how to use GitHub for **Saayam for All – 1.0 MVP**,
      – **WhatsApp group** messages (two attempts)  
   2. If no response after **two consecutive calls/reminders**, escalate the case to **Rao** for a decision.  
 
-•  When replacements are required, reach out to the relevant group lead (e.g. Product Manager lead such as **Likhith**) to assign a new member.  
+•  When replacements are required, reach out to the relevant group lead (e.g. Project Manager for Product manager team  is **Likhith**) to assign a new member.  
 
 ---
 
@@ -143,7 +140,7 @@ PM and BA teams aligned on how to use GitHub for **Saayam for All – 1.0 MVP**,
 
 ### Action Items  
 
-•  Split feature groups between Nikhil and Akshil and assign themselves to corresponding issues in [`saayam-for-all/biz`](https://github.com/saayam-for-all/biz).  
+•  Split feature groups between Akshil and Nikhil and assign themselves to corresponding issues in [`saayam-for-all/biz`](https://github.com/saayam-for-all/biz).  
 •  Add **Lead BA (Sudhisha)** as assignee on all feature group issues.  
 •  Ensure every MVP issue has at least one label, is attached to the `1.0 MVP` milestone, and is part of the  
    [1.0 MVP Release project board](https://github.com/orgs/saayam-for-all/projects/7/views/12?filterQuery=repo%3Asaayam-for-all%2Fbiz).  
