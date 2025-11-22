@@ -76,7 +76,7 @@ PM and BA teams aligned on how to use GitHub for **Saayam for All – 1.0 MVP**,
 
 •  **Milestones**  
   – Rao created milestone **`1.0 MVP`** in  
-    [`saayam-for-all/biz`](https://github.com/saayam-for-all/biz).  
+    [`saayam-for-all/biz/issues/21`](https://github.com/saayam-for-all/biz/issues/21).  
   – All MVP issues must be attached to this milestone.  
 
 •  **Projects & Status**  
