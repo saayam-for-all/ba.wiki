@@ -58,11 +58,14 @@ PM and BA teams aligned on how to use GitHub for **Saayam for All – 1.0 MVP**,
 #### 3. Assignees  
 
 •  For each issue under 1.0 MVP:  
-  – Add **all members** from the corresponding row in the  
-    [1.0 MVP Pages – Master Table](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages)  
-  – Assign Project Managers: half of feature groups to **Nikhil**, half to **Akshil**  
-  – Add **Lead BA (Sudhisha)** to every feature group issue  
-  – Maximum **10 assignees** per issue/module  
+  – First, check the **“Assignees / GitHub usernames” column** that has been added to the  
+    [1.0 MVP Pages – Master Table](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages).  
+  – Use the names/usernames from that column and add **exactly those people** in the **Assignees** section of the GitHub issue (as shown in the UI).  
+  – In addition, assign the responsible Project Manager (either **Nikhil** or **Akshil**, based on how feature groups are split).  
+  – Ensure **Lead BA (Sudhisha)** is included wherever the master table indicates.  
+  – Keep the total number of assignees per issue/module within the agreed limit (up to **10 assignees**).  
+
+---  
 
 ---
 
