@@ -7,6 +7,186 @@ Since this page is publicly accessible, please ensure that no sensitive informat
 
 ---
 <details>
+<summary>Meeting - Dec 05, 2025 </summary>
+
+### Time:  
+•  [5:00 PM EST / 2:00 PM PST]  
+
+### Attendees:  
+•  Rao Bhethanabotla (Lead)  
+•  Sudhisha Palle (Lead Business Analyst)  
+•  Nikhil Rajavarthanan (Project Manager)  
+•  Akshil Kumar (Project Manager)  
+•  Bhavana Kaki  
+•  Aniket Vasaikar  
+•  Advita Ingale  
+•  Arjun Rai  
+•  Asha Sree Bandaru  
+•  Asheesh Malviya  
+•  Baswa Amulya  
+•  Bharath Suresh Sanu  
+•  Hari Bolla  
+•  Haritha Patchari  
+•  Lalit Sharma  
+•  Lenis Rodrigues  
+•  Likhitha Konepalli  
+•  Prathmesh Rathod  
+•  Shrishti Shetty  
+•  Vedant Brahmbhatt  
+
+---
+
+### Overall  
+
+Team aligned on **professional meeting standards**, clarified **BA roles and responsibilities**, agreed on a **GitHub-based requirements documentation workflow**, and defined the **ETA collection process** for **1.0 MVP** delivery.
+
+---
+
+### Discussion Points  
+
+#### 1. Professional Meeting Standards  
+
+•  **Video presence policy** reinforced by Rao:  
+   - Rao emphasized the importance of professional video presence during meetings
+   - Team members must show their faces on camera (Zoom dress code policy)
+      
+•  **Non-compliance policy**:  
+   - Exception granted for today only; future violations will result in removal from the group
+
+---
+
+#### 2. New Member Introduction  
+
+•  **Prathmesh Rathod** introduced as a new member of the **Business Analyst team**.  
+•  Previously part of the **DevSecOps team**.  
+
+---
+
+#### 3. BA Roles & Responsibilities  
+
+•  All BAs must review the HR wiki for roles and responsibilities:  
+   – [HR Wiki – Roles & Responsibilities](https://github.com/saayam-for-all/hr/wiki/Roles-&-Responsibilities)  
+
+•  Expectations from BAs:  
+   – Take ownership of **entire feature rows** in the tracking sheet.  
+   – Act as **representatives** for their assigned pages/screens.  
+   – Drive **clear, complete requirements** and documentation for each feature/page.  
+   – Coordinate with Product Manager, UX, QA, and Dev teams to keep requirements aligned and up to date.  
+
+---
+
+#### 4. Requirements Documentation Process  
+
+**Reference master table:**  
+•  [1.0 MVP Pages – Master Table](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages)  
+
+**PRD Creation Workflow:**  
+•  BAs will collaborate with the **Product Manager** to create the **Product Requirements Document (PRD)**.  
+
+**Documentation Location:**  
+•  Requirements must be documented as **GitHub issues** in the Product Manager repository:  
+   – Repo: [`saayam-for-all/prod/issues`](https://github.com/saayam-for-all/prod/issues)  
+•  **Do NOT use Google Docs or other external tools** for requirements.  
+
+**Issue Naming Convention:**  
+•  Each page requirement must have a dedicated issue titled:  
+   – **`Requirement Doc for [Page Name]`**  
+
+**Requirements Content Guidelines:**  
+•  Each issue must clearly specify:  
+   – All **page details**  
+   – **Labels**, **tabs**, and **sections**  
+   – Expected **functionality** and behavior  
+
+**Linking Process:**  
+•  For each requirement:  
+   – Add the Product Manager’s issue link to the corresponding BA umbrella issue in:  
+     [`saayam-for-all/BA/issues`](https://github.com/saayam-for-all/BA/issues)  
+
+**Security Rationale:**  
+•  Project is **open source**, and all GitHub content is public.  
+•  Google Drive / external docs introduce **security and access risks**.  
+•  All public documentation should remain **within GitHub** repositories.  
+
+---
+
+#### 5. Cross-Team Coordination  
+
+•  Business Analysts must coordinate with:  
+   – **Product Manager** → Requirements documentation in `prod` repo.  
+   – **UX Design Engineer** → Design mockups, flows, UX documentation in UX repo.  
+   – **QA Engineer** → Test cases, manual vs automated testing plans, coverage.  
+   – **Dev Team** → Implementation tasks, technical feasibility, and constraints.  
+
+•  Each team maintains their own issues in **their respective repositories**, all linked to the **main BA issue** (umbrella structure).  
+
+---
+
+#### 6. Quality Assurance & Testing  
+
+•  BAs are responsible for ensuring **adequate testing coverage** from a requirements perspective.  
+
+•  BAs must verify with QA team:  
+   – **Code coverage percentages** (how much code is exercised by tests).  
+   – **Manual vs. automated testing** split and scope.  
+   – **End-to-end testing** strategy for critical flows.  
+
+•  System architecture considerations:  
+   – Project uses **distributed AWS services** such as:  
+     – Cognito  
+     – API Gateway  
+     – Lambda  
+     – Parameter Store  
+   – Due to this complexity, it is not realistic to claim software is **“bug free.”**  
+   – Need to understand and define **SLA/SLO** expectations clearly in vendor contracts.  
+
+---
+
+#### 7. Project Timeline & ETA Requirements  
+
+**Current Status:**  
+•  The **1.0 MVP page tracking sheet** currently has **no ETAs** in the last column.  
+•  BAs are responsible for **collecting ETAs** from all relevant team members.  
+
+**Context on Release Dates:**  
+•  Release dates are often **fixed well in advance** (e.g. major conferences).  
+•  Examples: **Oracle OpenWorld**, Amazon conferences in **Las Vegas**.  
+•  Teams must **work backwards from fixed release dates** to build realistic plans.  
+
+**ETA Collection Process (BA-driven):**  
+1. Contact all stakeholders: **Product Manager, UX, UI, QA, Dev**, etc.  
+2. Collect realistic ETAs assuming **8–10 hours of serious work per day**.  
+3. Consolidate estimates for each page/feature from all contributors.  
+
+**ETA Estimation Guidelines:**  
+•  Use realistic work hours (8–10 hrs/day).  
+•  Add buffer for **unexpected issues** (sickness, emergencies, dependency delays).  
+•  Recommended to add **~20% buffer or 1–2 extra days** to estimates.  
+•  Use **CPM (Critical Path Method)** and **PERT technique** for schedule planning and risk-adjusted timelines.  
+
+**Reference Video:**  
+•  CPM/PERT tutorial: https://www.youtube.com/watch?v=-TDh-5n90vk  
+
+---
+
+### Action Items  
+
+•  **Nikhil** to become **admin of BA WhatsApp group** and add the HR wiki BA role description link to the group description.  
+•  **All BAs** to review BA roles in the HR wiki:  
+   – [HR Wiki – Roles & Responsibilities](https://github.com/saayam-for-all/hr/wiki/Roles-&-Responsibilities)  
+•  **All team members** to sign up for the organization’s **development application** (mandatory).  
+•  **All BAs** to create requirement documents as **GitHub issues** in:  
+   – [`saayam-for-all/prod/issues`](https://github.com/saayam-for-all/prod/issues)  
+   – **Do not** use Google Docs for requirements.  
+•  **All BAs** to link Product Manager requirement issues to umbrella issues in:  
+   – [`saayam-for-all/BA/issues`](https://github.com/saayam-for-all/BA/issues)  
+•  **All BAs** to gather **ETAs from all stakeholders** for assigned pages (high priority).  
+•  **All BAs** to watch the **CPM/PERT tutorial video** and apply the methodology with a **~20% buffer** when estimating timelines.  
+
+</details>
+
+
+<details>
 <summary>Meeting - Nov 22, 2025</summary>
 
 ### Time:  
