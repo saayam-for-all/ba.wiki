@@ -7,6 +7,121 @@ Since this page is publicly accessible, please ensure that no sensitive informat
 
 ---
 <details>
+<summary>Meeting - Dec 12, 2025</summary>
+
+### Time:
+•  ~30 minutes  
+•  Virtual (Online)
+
+### Meeting Lead:
+•  Rao K Bhethanabotla
+
+### Attendees:
+•  Rao K Bhethanabotla  
+•  Nikhil Rajavarthanan (Project Manager Lead)  
+•  Akshil Kumar (Project Manager and Business Analyst)  
+•  Bhavana Shree Kaki  
+•  Charishma Bandari  
+•  Aniket Singh  
+•  Vedika Khandelwal  
+•  Lenis Rodrigues  
+•  Sakshi Shah  
+•  17 Other Business Analysts  
+
+---
+
+### Overall
+
+Team aligned on collecting **confirmed ETAs** across all workstreams, improving collaboration between **Admin** and **Super Admin** dashboard efforts, addressing blockers caused by **Product Manager transitions**, and rebalancing **Business Analyst assignments** across the master tracker.
+
+---
+
+### Discussion Points
+
+#### 1. ETA Collection and Updates (High Priority)
+
+•  All Business Analysts must collect **confirmed ETAs** from their respective team members (Frontend, Backend, UI/UX) and update the tracking sheet.  
+•  ETAs must be collected **issue-by-issue** by referencing the master tracker/wiki:  
+   – https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages  
+•  Set firm deadlines when requesting ETAs and follow up on delays.  
+•  Avoid unverified estimates; ETAs must reflect actual team input.
+
+---
+
+#### 2. Communication Improvement (Optional)
+
+•  Optional suggestion: create a **WhatsApp group per issue/workstream** to improve coordination and speed up clarifications among relevant team members.
+
+---
+
+#### 3. Admin Dashboard and Super Admin Dashboard Progress
+
+•  User stories have been shared with the Product Manager and a PRD has been created.  
+•  UI development is in progress with an estimated completion of **1–2 weeks**.  
+•  Risk noted due to limited UI/UX resource availability.  
+•  Admin and Super Admin dashboard teams should **collaborate closely** to avoid duplicate work and improve efficiency.  
+•  Current status: the main remaining item is the **Data Analytics tab**.
+
+---
+
+#### 4. Homepage Development Challenges (Blocked)
+
+•  Homepage workstream is blocked due to:  
+   - Product Manager transition and communication gaps  
+   - Unresponsive team members and unclear status  
+   - Lack of clarity on requirements  
+•  Update: a **new Product Manager is already assigned**; priority is to establish communication and confirm requirements/status.
+
+---
+
+#### 5. Support Platform Dashboard
+
+•  Product Manager transition occurred for this workstream; the previous Product Manager has left the organization.  
+•  A **new Product Manager assignment/enablement** is required to move forward effectively.  
+•  Requirements gathering is in progress and a requirements document is being prepared.  
+•  Access/assignment issues in the tracking/repository tool are causing delays.  
+•  Target: ETA to be shared next week once PRD/requirements documentation is received and ownership is confirmed.
+
+---
+
+#### 6. Volunteer Dashboard Status
+
+•  Work is ongoing on the volunteer-dashboard item.  
+•  Clarifications are pending due to limited availability/response from the Product Manager.  
+•  A comment was posted on the tracked item to establish communication.  
+•  A functionality document (including UI notes/issues) is being prepared and expected **by Sunday**.  
+•  ETA will be reconfirmed after alignment with the Project Management team.
+
+---
+
+#### 7. Health Categories and Education/Career Support
+
+•  Education/Career support user story is completed; remaining implementation work is pending for subcategories.  
+•  A meeting is scheduled later today to confirm remaining requirements and database structure.  
+•  Super Admin Dashboard status reiterated: only the **Data Analytics tab** remains pending.
+
+---
+
+#### 8. Resource Allocation and Team Assignments
+
+•  Multiple Business Analysts are assigned to certain single issues.  
+•  Decision: most issues require **only 1–2 BAs maximum**.  
+•  Assign BAs to items on the master table that currently have **no BA assigned**.  
+•  Reduce over-assignment by reassigning BAs from crowded issues to open/unowned items.
+
+---
+
+### Key Decisions
+
+•  All Business Analysts must provide **confirmed ETAs** and update the tracking sheet using the master tracker/wiki as reference.  
+•  Round-robin updates will be used in meetings to review each assigned item for progress and blockers.  
+•  Admin and Super Admin dashboard teams will collaborate to avoid duplicate work.  
+•  BA assignments will be corrected: most issues should have 1–2 BAs, and unassigned issues must receive coverage.  
+•  Tracking table requires cleanup and standardization.
+
+</details>
+
+<details>
 <summary>Meeting - Dec 05, 2025 </summary>
 
 ### Time:  
